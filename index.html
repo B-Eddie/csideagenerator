@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="A creative idea generator that pulls random prompts from the internet to spark your imagination."
+    />
+    <title>Creative Idea Generator</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>Creative Idea Generator</h1>
+        <p>// Click the button to spark your imagination!</p>
+      </header>
+      <main role="main">
+        <button
+          id="generate-btn"
+          type="button"
+          aria-describedby="button-description"
+        >
+          Generate Idea
+        </button>
+        <div
+          id="idea-display"
+          class="idea-box"
+          aria-live="polite"
+          aria-atomic="true"
+        >
+          <p>// Your creative idea will appear here.</p>
+        </div>
+        <div id="button-description" class="sr-only">
+          Click to generate a new creative writing or design prompt
+        </div>
+      </main>
+      <footer>
+        <p>Built with HTML, CSS, and JavaScript.</p>
+      </footer>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
